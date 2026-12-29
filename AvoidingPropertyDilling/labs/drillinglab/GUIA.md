@@ -685,6 +685,8 @@ class SlottedTerminalTest {
 
 🎤 **Pergunta de entrevista:** um slot captura um valor que muda. A moldura recompõe? → [Q4](../../../../02_perguntas_e_respostas.md#4-sênior-um-slot-captura-um-valor-que-muda-a-moldura-recompõe).
 
+> **Depois deste lab:** a moldura com slots aceita qualquer composable, até um `Slider` no lugar do seletor de par. O [Typed Slots Lab](../../../../../slots_type_safe/typed-slots-lab/GUIA.md#passo-1--o-slot-aberto-e-o-intruso) parte deste mesmo terminal, fecha os slots com tipos e mede o que isso custa em recomposição.
+
 ☑️ **Checklist do passo 2**
 - [ ] Criei `SlottedTerminal.kt`, `DescentStage.kt` e atualizei `DrillingScreen.kt`.
 - [ ] `SlottedTerminalTest` verde (**35** no total); as molduras têm 0 callbacks.
